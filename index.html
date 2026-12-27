@@ -1,6 +1,41 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Digital Money | Home</title><link rel="stylesheet" href="style.css"></head>
-<body><header class="top"><a class="brand" href="index.html"><span class="brand-icon">₹</span> Digital<span>Money</span></a><button class="menu" aria-label="Toggle navigation">☰</button><nav><a class="active" href="index.html">Home</a><a href="about.html">About</a><a href="methods.html">Payment Methods</a><a href="apps.html">Apps</a><a href="india.html">Digital India</a><a href="safety.html">Safety</a></nav></header>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Digital Money | Home</title><link rel="stylesheet" href="style.css"><style>
+.welcome-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 20% 20%,rgba(255,255,255,.16),transparent 42%),linear-gradient(135deg,#172b5c 0%,#5267ee 52%,#8b5cf6 100%);opacity:1;visibility:visible;transition:opacity .6s ease,visibility .6s ease}
+.welcome-splash.hide{opacity:0;visibility:hidden;pointer-events:none}
+.welcome-card{max-width:560px;width:100%;padding:40px 34px 34px;border-radius:26px;background:rgba(255,255,255,.97);color:var(--ink);text-align:center;box-shadow:0 30px 80px rgba(10,18,48,.35);position:relative;overflow:hidden;animation:splashPop .45s cubic-bezier(.22,1,.36,1)}
+.welcome-badge{display:inline-flex;align-items:center;justify-content:center;width:58px;height:58px;border-radius:18px;background:linear-gradient(135deg,var(--blue),var(--purple));color:#fff;font:800 30px Manrope,sans-serif;box-shadow:0 12px 28px rgba(82,103,238,.35);margin-bottom:18px}
+.welcome-eyebrow{font-size:11px;letter-spacing:2px;font-weight:800;color:var(--blue);margin:0 0 12px;text-transform:uppercase}
+.welcome-message{font:700 clamp(20px,3.2vw,25px)/1.5 Manrope,'DM Sans',sans-serif;letter-spacing:-.4px;color:var(--ink);margin:0 0 26px}
+.welcome-btn{border:0;cursor:pointer;padding:14px 30px;border-radius:12px;background:linear-gradient(110deg,var(--blue),var(--purple));color:#fff;font:700 14px 'DM Sans',sans-serif;box-shadow:0 12px 26px rgba(82,103,238,.35);transition:transform .15s ease,box-shadow .15s ease}
+.welcome-btn:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(82,103,238,.45)}
+.welcome-btn:focus-visible{outline:3px solid #c7d2fe;outline-offset:3px}
+.welcome-progress{position:absolute;left:0;bottom:0;height:4px;width:100%;background:#eef0ff}
+.welcome-progress span{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--blue),var(--purple));transform-origin:left center;animation:splashTimer 3.5s linear forwards}
+@keyframes splashPop{from{opacity:0;transform:translateY(16px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes splashTimer{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+@media(max-width:520px){.welcome-card{padding:32px 22px 28px;border-radius:22px}.welcome-message{margin-bottom:22px}}
+</style></head>
+<body><div id="welcomeSplash" class="welcome-splash" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle"><div class="welcome-card"><div class="welcome-badge" aria-hidden="true">₹</div><p class="welcome-eyebrow">Welcome</p><p id="welcomeTitle" class="welcome-message">This amazing site is created by Tanmay Pachauri from Class 12th-D of B.S Public School, Sadabad. Enjoy ♥️✨</p><button id="enterSiteBtn" class="welcome-btn" type="button">Enter Site</button><div class="welcome-progress" aria-hidden="true"><span></span></div></div></div><header class="top"><a class="brand" href="index.html"><span class="brand-icon">₹</span> Digital<span>Money</span></a><button class="menu" aria-label="Toggle navigation">☰</button><nav><a class="active" href="index.html">Home</a><a href="about.html">About</a><a href="methods.html">Payment Methods</a><a href="apps.html">Apps</a><a href="india.html">Digital India</a><a href="safety.html">Safety</a></nav></header>
 <main><section class="hero"><div class="hero-copy"><p class="eyebrow">ECONOMICS • CLASS XII PROJECT</p><h1>Money is changing.<br><em>Payments are going digital.</em></h1><p class="lead">Explore how technology is transforming the way people pay, save and transfer money in everyday life.</p><div class="actions"><a class="btn" href="about.html">Explore the website →</a><a class="text-link" href="methods.html">Discover payment methods</a></div><div class="stats"><div><b>24/7</b><small>Convenient access</small></div><div><b>Quick</b><small>Digital transfers</small></div><div><b>Connected</b><small>Across devices</small></div></div></div><div class="hero-art"><div class="orb orb1"></div><div class="phone"><div class="speaker"></div><div class="phone-label">WALLET</div><div class="balance">₹ 2,450<span>Sample balance</span></div><div class="pay-circle">↗</div><div class="phone-bottom"><i></i><i></i><i></i></div></div><div class="floating-card card-a">▦ <span>Scan & Pay</span></div><div class="floating-card card-b">✓ <span>Payment successful</span></div></div></section>
 <section class="section"><div class="section-heading"><p class="eyebrow">START HERE</p><h2>A new way to move money</h2><p>Digital money uses electronic systems to make payments and transfers without relying only on physical cash.</p></div><div class="grid three"><a class="tile" href="about.html"><div class="tile-icon">✦</div><h3>Understand it</h3><p>Learn what digital money means and how it works.</p><span>Read more →</span></a><a class="tile" href="methods.html"><div class="tile-icon">▣</div><h3>Explore methods</h3><p>Discover UPI, cards, net banking and mobile wallets.</p><span>Explore →</span></a><a class="tile" href="safety.html"><div class="tile-icon">♢</div><h3>Stay safe</h3><p>Know simple habits for safer digital payments.</p><span>Learn safety →</span></a></div></section>
-<section class="banner"><div><p class="eyebrow">A QUICK REMINDER</p><h2>Digital convenience works best with digital awareness.</h2><p>Always check the receiver and amount before confirming a payment.</p></div><a class="btn light" href="safety.html">Payment safety tips →</a></section></main><footer><span>© 2026 Digital Money Project</span><span>Class XII Economics • Educational website</span></footer><script src="script.js"></script></body></html>
+<section class="banner"><div><p class="eyebrow">A QUICK REMINDER</p><h2>Digital convenience works best with digital awareness.</h2><p>Always check the receiver and amount before confirming a payment.</p></div><a class="btn light" href="safety.html">Payment safety tips →</a></section></main><footer><span>© 2026 Digital Money Project</span><span>Class XII Economics • Educational website</span></footer><script>
+(function(){
+  var splash=document.getElementById('welcomeSplash');
+  var btn=document.getElementById('enterSiteBtn');
+  if(!splash)return;
+  var dismissed=false;
+  var timer;
+  function dismiss(){
+    if(dismissed)return;
+    dismissed=true;
+    clearTimeout(timer);
+    splash.classList.add('hide');
+    splash.setAttribute('aria-hidden','true');
+    setTimeout(function(){if(splash.parentNode)splash.parentNode.removeChild(splash);},650);
+  }
+  timer=setTimeout(dismiss,3500);
+  if(btn)btn.addEventListener('click',dismiss);
+  splash.addEventListener('click',function(e){if(e.target===splash)dismiss();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')dismiss();});
+})();
+</script><script src="script.js"></script></body></html>
