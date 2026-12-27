@@ -29,6 +29,12 @@
 .upi-error{min-height:18px;margin:-6px 0 12px;font-size:12px;font-weight:600;color:#c2410c}
 .upi-pay-btn{width:100%;border:0;cursor:pointer;padding:14px 20px;border-radius:12px;background:linear-gradient(110deg,var(--blue),var(--purple));color:#fff;font:700 14px 'DM Sans',sans-serif;box-shadow:0 10px 24px rgba(82,103,238,.28);transition:transform .15s ease,box-shadow .15s ease}
 .upi-pay-btn:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(82,103,238,.36)}
+.upi-actions{display:grid;gap:10px}
+.phonepe-btn{width:100%;border:0;cursor:pointer;padding:14px 20px;border-radius:12px;background:#5f259f;color:#fff;font:700 14px 'DM Sans',sans-serif;box-shadow:0 10px 24px rgba(95,37,159,.28);display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:background .15s ease,transform .15s ease,box-shadow .15s ease}
+.phonepe-btn:hover{background:#4c1d82;transform:translateY(-2px);box-shadow:0 14px 28px rgba(95,37,159,.36)}
+.phonepe-btn:focus-visible{outline:3px solid #d8b4fe;outline-offset:3px}
+.phonepe-icon{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,.2);font:800 13px Manrope,sans-serif}
+.phonepe-note{margin:8px 0 0;text-align:center;font-size:12px;line-height:1.5;color:#5b21b6;background:#f5f3ff;border:1px solid #e9d5ff;border-radius:10px;padding:8px 12px}
 .upi-pay-btn:focus-visible,.upi-reset-btn:focus-visible{outline:3px solid #c7d2fe;outline-offset:3px}
 .upi-disclaimer{margin:12px 0 0;text-align:center;font-size:11px;color:var(--muted)}
 .upi-success{text-align:center;padding:8px 0 4px;animation:splashPop .35s cubic-bezier(.22,1,.36,1)}
@@ -47,7 +53,7 @@
 <body><div id="welcomeSplash" class="welcome-splash" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle"><div class="welcome-card"><div class="welcome-badge" aria-hidden="true">₹</div><p class="welcome-eyebrow">Welcome</p><p id="welcomeTitle" class="welcome-message">This amazing site is created by Tanmay Pachauri from Class 12th-D of B.S Public School, Sadabad. Enjoy ♥️✨</p><button id="enterSiteBtn" class="welcome-btn" type="button">Enter Site</button><div class="welcome-progress" aria-hidden="true"><span></span></div></div></div><header class="top"><a class="brand" href="index.html"><span class="brand-icon">₹</span> Digital<span>Money</span></a><button class="menu" aria-label="Toggle navigation">☰</button><nav><a class="active" href="index.html">Home</a><a href="about.html">About</a><a href="methods.html">Payment Methods</a><a href="apps.html">Apps</a><a href="india.html">Digital India</a><a href="safety.html">Safety</a></nav></header>
 <main><section class="hero"><div class="hero-copy"><p class="eyebrow">ECONOMICS • CLASS XII PROJECT</p><h1>Money is changing.<br><em>Payments are going digital.</em></h1><p class="lead">Explore how technology is transforming the way people pay, save and transfer money in everyday life.</p><div class="actions"><a class="btn" href="about.html">Explore the website →</a><a class="text-link" href="methods.html">Discover payment methods</a></div><div class="stats"><div><b>24/7</b><small>Convenient access</small></div><div><b>Quick</b><small>Digital transfers</small></div><div><b>Connected</b><small>Across devices</small></div></div></div><div class="hero-art"><div class="orb orb1"></div><div class="phone"><div class="speaker"></div><div class="phone-label">WALLET</div><div class="balance">₹ 2,450<span>Sample balance</span></div><div class="pay-circle">↗</div><div class="phone-bottom"><i></i><i></i><i></i></div></div><div class="floating-card card-a">▦ <span>Scan & Pay</span></div><div class="floating-card card-b">✓ <span>Payment successful</span></div></div></section>
 <section class="section"><div class="section-heading"><p class="eyebrow">START HERE</p><h2>A new way to move money</h2><p>Digital money uses electronic systems to make payments and transfers without relying only on physical cash.</p></div><div class="grid three"><a class="tile" href="about.html"><div class="tile-icon">✦</div><h3>Understand it</h3><p>Learn what digital money means and how it works.</p><span>Read more →</span></a><a class="tile" href="methods.html"><div class="tile-icon">▣</div><h3>Explore methods</h3><p>Discover UPI, cards, net banking and mobile wallets.</p><span>Explore →</span></a><a class="tile" href="safety.html"><div class="tile-icon">♢</div><h3>Stay safe</h3><p>Know simple habits for safer digital payments.</p><span>Learn safety →</span></a></div></section>
-<section class="upi-demo-section" aria-labelledby="upiDemoHeading"><div class="upi-demo-card"><span class="demo-pill">DEMO ONLY • NO REAL MONEY</span><h2 id="upiDemoHeading">Try a Sample UPI Payment</h2><p class="upi-demo-sub">See how an instant digital payment confirmation works using a pretend UPI ID and amount.</p><form id="upiDemoForm" novalidate><div class="upi-field"><label for="demoUpiId">Sample UPI ID</label><input id="demoUpiId" name="upiId" type="text" value="student@demobank" placeholder="example@demobank" autocomplete="off" required></div><div class="upi-field"><label for="demoAmount">Amount (₹)</label><div class="upi-input-wrap"><span class="upi-prefix" aria-hidden="true">₹</span><input id="demoAmount" class="has-prefix" name="amount" type="number" min="1" step="0.01" value="250" placeholder="Enter amount" inputmode="decimal" required></div></div><p id="upiDemoError" class="upi-error" role="alert" aria-live="polite"></p><button type="submit" class="upi-pay-btn">Pay Now</button><p class="upi-disclaimer">Educational simulation only — no bank account is linked and no real money is transferred.</p></form><div id="upiDemoSuccess" class="upi-success is-hidden" aria-live="polite"><div class="upi-check" aria-hidden="true">✓</div><h3>Payment Successful!</h3><div class="upi-receipt"><div><span>Amount Paid</span><strong id="receiptAmount">₹0</strong></div><div><span>Paid To (UPI ID)</span><strong id="receiptUpi">—</strong></div><div><span>Reference ID</span><strong id="receiptRef">DEMO-000000</strong></div><div><span>Status</span><strong>DEMO ONLY • NO REAL MONEY</strong></div></div><button id="upiResetBtn" type="button" class="upi-reset-btn">Try Another Demo</button></div></div></section>
+<section class="upi-demo-section" aria-labelledby="upiDemoHeading"><div class="upi-demo-card"><span class="demo-pill">DEMO ONLY • NO REAL MONEY</span><h2 id="upiDemoHeading">Try a Sample UPI Payment</h2><p class="upi-demo-sub">See how an instant digital payment confirmation works using a pretend UPI ID and amount.</p><form id="upiDemoForm" novalidate><div class="upi-field"><label for="demoUpiId">Sample UPI ID</label><input id="demoUpiId" name="upiId" type="text" value="student@demobank" placeholder="example@demobank" autocomplete="off" required></div><div class="upi-field"><label for="demoAmount">Amount (₹)</label><div class="upi-input-wrap"><span class="upi-prefix" aria-hidden="true">₹</span><input id="demoAmount" class="has-prefix" name="amount" type="number" min="1" step="0.01" value="250" placeholder="Enter amount" inputmode="decimal" required></div></div><p id="upiDemoError" class="upi-error" role="alert" aria-live="polite"></p><div class="upi-actions"><button type="submit" class="upi-pay-btn">Pay Now</button><button id="phonePeBtn" type="button" class="phonepe-btn"><span class="phonepe-icon" aria-hidden="true">₹</span><span>Pay with PhonePe</span></button></div><p id="phonePeDesktopNote" class="phonepe-note">Works on mobile phones with PhonePe or any UPI app installed.</p><p class="upi-disclaimer">Educational simulation only — no bank account is linked by this website. Only use a test/sample UPI ID unless you intend to open your mobile UPI app.</p></form><div id="upiDemoSuccess" class="upi-success is-hidden" aria-live="polite"><div class="upi-check" aria-hidden="true">✓</div><h3>Payment Successful!</h3><div class="upi-receipt"><div><span>Amount Paid</span><strong id="receiptAmount">₹0</strong></div><div><span>Paid To (UPI ID)</span><strong id="receiptUpi">—</strong></div><div><span>Reference ID</span><strong id="receiptRef">DEMO-000000</strong></div><div><span>Status</span><strong>DEMO ONLY • NO REAL MONEY</strong></div></div><button id="upiResetBtn" type="button" class="upi-reset-btn">Try Another Demo</button></div></div></section>
 <section class="banner"><div><p class="eyebrow">A QUICK REMINDER</p><h2>Digital convenience works best with digital awareness.</h2><p>Always check the receiver and amount before confirming a payment.</p></div><a class="btn light" href="safety.html">Payment safety tips →</a></section></main><footer><span>© 2026 Digital Money Project</span><span>Class XII Economics • Educational website</span></footer><script>
 (function(){
   var splash=document.getElementById('welcomeSplash');
@@ -78,35 +84,86 @@
   var receiptUpi=document.getElementById('receiptUpi');
   var receiptRef=document.getElementById('receiptRef');
   var resetBtn=document.getElementById('upiResetBtn');
+  var phonePeBtn=document.getElementById('phonePeBtn');
+  var phonePeNote=document.getElementById('phonePeDesktopNote');
   if(!form||!successBox)return;
+  var isMobile=/Android|iPhone|iPad|iPod|IEMobile|Opera Mini/i.test(navigator.userAgent||'');
+  if(phonePeNote&&isMobile){phonePeNote.classList.add('is-hidden');}
   function makeDemoRef(){
     var chars='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
     var code='';
     for(var i=0;i<8;i++){code+=chars.charAt(Math.floor(Math.random()*chars.length));}
     return 'DEMO-'+code;
   }
-  form.addEventListener('submit',function(e){
-    e.preventDefault();
+  function validateInputs(){
     var upi=(upiInput.value||'').trim();
     var amt=parseFloat(amtInput.value);
     if(!upi||upi.indexOf('@')<1||upi.indexOf('@')===upi.length-1){
       errEl.textContent='Please enter a valid sample UPI ID (for example: student@demobank).';
       upiInput.focus();
-      return;
+      return null;
     }
     if(isNaN(amt)||amt<=0){
       errEl.textContent='Please enter a demo amount greater than ₹0.';
       amtInput.focus();
-      return;
+      return null;
     }
     errEl.textContent='';
-    var formattedAmt='₹'+amt.toLocaleString('en-IN',{minimumFractionDigits:amt%1===0?0:2,maximumFractionDigits:2});
+    return {upi:upi,amt:amt};
+  }
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var data=validateInputs();
+    if(!data)return;
+    var formattedAmt='₹'+data.amt.toLocaleString('en-IN',{minimumFractionDigits:data.amt%1===0?0:2,maximumFractionDigits:2});
     receiptAmount.textContent=formattedAmt;
-    receiptUpi.textContent=upi;
+    receiptUpi.textContent=data.upi;
     receiptRef.textContent=makeDemoRef();
     form.classList.add('is-hidden');
     successBox.classList.remove('is-hidden');
   });
+  if(phonePeBtn){
+    phonePeBtn.addEventListener('click',function(){
+      var data=validateInputs();
+      if(!data)return;
+      var amtParam=data.amt%1===0?String(data.amt):data.amt.toFixed(2);
+      var query='pa='+encodeURIComponent(data.upi)+'&pn=Tanmay%20Pachauri&am='+encodeURIComponent(amtParam)+'&cu=INR&tn=Digital%20Money%20Demo';
+      var phonePeUrl='phonepe://pay?'+query;
+      var upiUrl='upi://pay?'+query;
+      if(!isMobile){
+        if(phonePeNote){
+          phonePeNote.textContent='Works on mobile phones with PhonePe or any UPI app installed.';
+          phonePeNote.classList.remove('is-hidden');
+        }
+        return;
+      }
+      var appOpened=false;
+      var fallbackTimer;
+      function markOpened(){
+        appOpened=true;
+        clearTimeout(fallbackTimer);
+        cleanup();
+      }
+      function onVisibilityChange(){
+        if(document.hidden){markOpened();}
+      }
+      function cleanup(){
+        document.removeEventListener('visibilitychange',onVisibilityChange);
+        window.removeEventListener('pagehide',markOpened);
+        window.removeEventListener('blur',markOpened);
+      }
+      document.addEventListener('visibilitychange',onVisibilityChange);
+      window.addEventListener('pagehide',markOpened);
+      window.addEventListener('blur',markOpened);
+      window.location.href=phonePeUrl;
+      fallbackTimer=setTimeout(function(){
+        cleanup();
+        if(!appOpened&&!document.hidden){
+          window.location.href=upiUrl;
+        }
+      },1200);
+    });
+  }
   resetBtn.addEventListener('click',function(){
     errEl.textContent='';
     successBox.classList.add('is-hidden');
